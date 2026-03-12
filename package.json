@@ -1,0 +1,22 @@
+{
+  "name": "shopping-e2e-framework",
+  "version": "2.0.0",
+  "description": "Config-driven multi-site Playwright E2E regression framework",
+  "scripts": {
+    "test":                    "npx playwright test",
+    "test:headed":             "npx playwright test --headed",
+    "test:ui":                 "npx playwright test --ui",
+    "test:login":              "npx playwright test tests/login.spec.js",
+    "test:inventory":          "npx playwright test tests/inventory.spec.js",
+    "test:checkout":           "npx playwright test tests/checkout.spec.js",
+    "report":                  "npx playwright show-report reports",
+    "site:saucedemo":          "cross-env SITE=saucedemo npx playwright test",
+    "site:demowebshop":        "cross-env SITE=demowebshop npx playwright test",
+    "site:automationexercise": "cross-env SITE=automationexercise npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "cross-env": "^7.0.3",
+    "playwright": "^1.40.0"
+  }
+}
